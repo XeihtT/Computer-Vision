@@ -1,0 +1,9 @@
+# Modelos pesados
+*.caffemodel
+*.net
+*.enet
+*.weights
+*.h5
+
+# Carpetas de datos o modelos si las hay
+Entrega4/netData/models/
